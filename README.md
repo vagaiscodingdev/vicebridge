@@ -41,8 +41,7 @@ Discord: https://discord.gg/GrandTheftPC · Telegram: https://t.me/mandyport
 
 ## Where it stands
 
-**Playable in the open world, at about half the frame rate of the console.** Measurements reported by the ProjectLeonida/mandy maintainer on
-2026-11-28:
+**Playable in the open world, at about half the frame rate of the console.** Measurements reported by the ProjectLeonida/mandy maintainer:
 
 | | |
 |---|---|
