@@ -2,7 +2,7 @@
   <b>ViceBridge</b>
 </h1>
 
-<p align="center">Source-only downstream of <a href="https://github.com/ProjectLeonida/mandy">ProjectLeonida/mandy</a> at commit <code>128579e9</code>, imported on 2026-12-03. Released under GPL-3.0.</p>
+<p align="center">Source-only downstream of <a href="https://github.com/ProjectLeonida/mandy">ProjectLeonida/mandy</a> at commit <code>128579e9</code>, imported on 2026-12-03. Released under GPLv3 (or any later version).</p>
 
 <h4 align="center">Grand Theft Auto VI (Xbox Series) running on Windows, from your own copy.
 </h4>
@@ -41,8 +41,8 @@ Discord: https://discord.gg/GrandTheftPC · Telegram: https://t.me/mandyport
 
 ## Where it stands
 
-**Playable in the open world, at about half the frame rate of the console.** Measured by the maintainer on
-2026-11-28 (this project's own numbers, not quoted from another project):
+**Playable in the open world, at about half the frame rate of the console.** Measurements reported by the ProjectLeonida/mandy maintainer on
+2026-11-28:
 
 | | |
 |---|---|
@@ -74,7 +74,7 @@ heap's buffer spans are kept indexed as slots change (`LEONIDA_INDEX_HEAP_SPANS`
 
 ### Starting it
 
-1. Download this repository: `git clone https://github.com/ProjectLeonida/mandy` (or the ZIP).
+1. Download this repository: `git clone https://github.com/vagaiscodingdev/vicebridge` (or the ZIP).
 2. **NVIDIA cards:** double-click `d3d12\Get-NVIDIA-DLSS.cmd` once. It fetches the few NVIDIA files DLSS and frame
    generation need (about 70 MB, from NVIDIA's own GitHub) into `d3d12\nvidia-sdk\`. Without them the game runs
    all the same, without DLSS and frame generation.
@@ -168,7 +168,7 @@ builds into `Documents\Leonida`; `python -I make_game.py --help` lists every opt
 of work space (the asset export alone about 370 GB, or about 340 GB with `--no-audio`), Python 3.12+, the .NET 8 SDK, the Vulkan SDK, LLVM 21+ with the
 AMDGPU target for `llvm-mc` (`scripts\build_llvm_mc.ps1` builds one on Windows) and, for the runtime stage, Visual
 Studio 2022 with the Windows SDK 10.0.26100 or newer; `--stages check,shaders,runtime` needs about 30 GB. Clone with
-`git clone --recursive https://github.com/ProjectLeonida/mandy` for the `third_party/rpf9-explorer` submodule. [docs/design.md](docs/design.md) has the formats and the
+`git clone --recursive https://github.com/vagaiscodingdev/vicebridge` for the `third_party/rpf9-explorer` submodule. [docs/design.md](docs/design.md) has the formats and the
 translator's contract, [docs/linux.md](docs/linux.md) the Linux steps.
 
 | Piece | Where it stands |
